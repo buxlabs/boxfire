@@ -1,6 +1,6 @@
 {
   "name": "boxfire",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Static site generator",
   "main": "index.js",
   "scripts": {
