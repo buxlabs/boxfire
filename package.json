@@ -25,17 +25,16 @@
   "homepage": "https://github.com/buxlabs/boxfire#readme",
   "dependencies": {
     "awesome-debounce-promise": "^2.1.0",
-    "chokidar": "^4.0.3",
-    "compression": "^1.7.4",
-    "express": "^5.1.0",
-    "glob": "^13.0.0",
-    "pretty-error": "^4.0.0",
-    "sharp": "^0.34.5"
+    "chokidar": "^6.0.1",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "glob": "^15.0.9",
+    "sharp": "^0.35.6"
   },
   "prettier": {
     "semi": false
   },
   "devDependencies": {
-    "boxwood": "^2.4.2"
+    "boxwood": "^2.21.0"
   }
 }

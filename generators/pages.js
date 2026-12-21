@@ -42,10 +42,7 @@ async function generatePage({
 }) {
   const { template } = compile(view)
   const currentPath = getCurrentPath({ input, view: path })
-  const canonical = getCanonical({
-    domain,
-    currentPath,
-  })
+  const canonical = domain && getCanonical({ domain, currentPath })
   const html = template({ currentPath, canonical, paths, ...data })
   const out = path.replace(join(input, "views"), output).replace(".js", ".html")
   const dir = dirname(out)
